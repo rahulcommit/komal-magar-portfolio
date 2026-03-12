@@ -157,7 +157,7 @@
       tags: ['Animation', '3D'],
       videoSrc: work2,
       imageBg: workBg2,
-      url: 'https://github.com/Hetari/iphone15-pro-clone',
+      url: 'https://github.com/Magar/iphone15-pro-clone',
       year: '2024',
     },
     {
@@ -166,7 +166,7 @@
       tags: ['Vue.js', 'Tailwind', 'AI'],
       videoSrc: work3,
       imageBg: workBg3,
-      url: 'https://github.com/Hetari/axon',
+      url: 'https://github.com/Magar/axon',
 
       year: '2024',
     },
@@ -176,7 +176,7 @@
       tags: ['Vue.js', 'Laravel'],
       videoSrc: work4,
       imageBg: workBg4,
-      url: 'https://github.com/Hetari/blog',
+      url: 'https://github.com/Magar/blog',
       year: '2023',
     },
     {
@@ -185,7 +185,7 @@
       tags: ['Python', 'CLI', 'Youtube'],
       videoSrc: work1,
       imageBg: workBg1,
-      url: 'https://github.com/hetari/pyutube',
+      url: 'https://github.com/magar/pyutube',
       year: '2024',
     },
   ];

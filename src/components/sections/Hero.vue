@@ -5,7 +5,7 @@
       class="sticky top-0 flex min-h-svh w-full items-end pb-[clamp(2.25rem,2.1786rem_+_0.3571vi,2.5rem)]"
     >
       <div class="relative flex w-full flex-col items-center">
-        <div class="w-full items-end overflow-clip">
+        <div class="w-full items-end overflow-visible">
           <div class="flex w-full items-start gap-10">
             <MyName />
             <Star id="star" class="hide-on-mobile translate-x-full" />
@@ -69,7 +69,7 @@
             <img
               id="profile-img"
               :src="profile"
-              alt="Ebraheem profile"
+              alt="Komal profile"
               class="size-full scale-90 rounded-lg object-cover object-top brightness-110 grayscale"
             />
           </div>

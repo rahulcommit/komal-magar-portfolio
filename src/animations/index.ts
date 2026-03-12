@@ -322,7 +322,7 @@ const animateHeroNav = () => {
     ease: 'power4.inOut',
   });
 
-  gsap.to('#svg-my-en-name g path', {
+  gsap.to('#svg-my-en-name .name-letter', {
     y: 0,
     delay: 0.2,
     duration: 1.5,
