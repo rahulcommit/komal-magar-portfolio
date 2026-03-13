@@ -46,7 +46,7 @@ const socialLinks = [
   },
   {
     label: 'GitHub',
-    url: 'https://github.com/magar',
+    url: 'https://github.com/komalmagar17',
   },
   {
     label: 'LinkedIn',
@@ -58,10 +58,6 @@ const resourceLinks = [
   {
     label: 'Pillarstack',
     url: 'https://www.pillarstack.com',
-  },
-  {
-    label: 'Figma Template',
-    url: 'https://www.figma.com/community/file/1328038510191576951/project-starter-template',
   },
 ];
 

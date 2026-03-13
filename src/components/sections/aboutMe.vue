@@ -56,12 +56,16 @@
             ( ABOUT ME )
           </p>
           <p class="heading-6 font-fancy w-full text-balance sm:max-w-[40ch]">
-            Creating great web experiences is my primary focus. I ensure each
-            project leaves users with a feel-good sensation through meticulous
-            attention to detail and user-centric design principles. <br /><br />
-            When I'm not immersed in web development and design, you can find me
-            sharing insights about my freelance journey on <i>&Xopf;</i>,
-            loudly, playing music (Funk), or just relaxing.
+            My name is Komal Magar, a first-year B.Tech Computer Science student
+            (2025–2029) at Veer Surendra Sai University of Technology. <br /><br />
+            I am a web developer passionate about building modern and interactive
+            digital experiences. My work focuses on creating clean, responsive
+            interfaces while ensuring strong functionality behind the scenes. <br /><br />
+            Alongside web development, I am actively learning and practicing database
+            management and data science to broaden my understanding of how systems
+            store, process, and derive insights from data. <br /><br />
+            I enjoy experimenting with new technologies, building projects, and
+            continuously improving my skills as a developer.
           </p>
         </div>
       </div>
@@ -88,7 +92,7 @@
 
   onBeforeMount(() => {
     aboutMe.value = textSplitterIntoChar(
-      'Programmer, Developer, Web-animator/',
+      'Programmer, Developer, AI\u00A0Geek/',
       true,
       true,
     );

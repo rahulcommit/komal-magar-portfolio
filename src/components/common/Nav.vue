@@ -54,8 +54,8 @@
           <Link
             class="font-medium tracking-wider"
             tag="p"
-            label="magar4all@gmail.com"
-            url="mailto:magar4all@gmail.com"
+            label="Dkingsukuna@gmail.com"
+            url="mailto:Dkingsukuna@gmail.com"
           />
           <div class="mt-6 flex flex-wrap justify-start gap-1">
             <Button

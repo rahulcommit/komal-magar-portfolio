@@ -56,7 +56,7 @@
                   class="contact"
                   label="Get in touch"
                 /> -->
-                <Button label="Get in touch" url="https://wa.me/967775367671" />
+                <Button label="Get in touch" url="https://wa.me/917205778162" />
               </div>
             </div>
           </div>
