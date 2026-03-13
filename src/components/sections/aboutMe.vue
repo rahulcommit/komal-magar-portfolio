@@ -92,7 +92,7 @@
 
   onBeforeMount(() => {
     aboutMe.value = textSplitterIntoChar(
-      'Programmer, Developer, AI\u00A0Geek/',
+      'Programmer, Developer, AI\u00A0Geek\u00A0/',
       true,
       true,
     );

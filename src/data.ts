@@ -41,8 +41,8 @@ const socialLinks = [
     url: 'https://x.com/magardev',
   },
   {
-    label: 'Telegram',
-    url: 'https://t.me/e_1_e',
+    label: 'Instagram',
+    url: 'https://instagram.com/Eyemmickeyo',
   },
   {
     label: 'GitHub',
