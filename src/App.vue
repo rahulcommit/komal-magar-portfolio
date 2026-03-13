@@ -53,6 +53,7 @@
     </div>
 
     <aboutMe />
+    <Skills />
     <People />
     <Contact />
   </main>
@@ -67,6 +68,7 @@
     Services,
     Works,
     aboutMe,
+    Skills,
     Contact,
   } from '@/components/sections';
   import { onMounted, type Ref, ref, watch } from 'vue';
