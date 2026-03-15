@@ -38,7 +38,7 @@ const navbarLinks = [
 const socialLinks = [
   {
     label: 'X',
-    url: 'https://x.com/magardev',
+    url: '#',
   },
   {
     label: 'Instagram',
@@ -50,7 +50,7 @@ const socialLinks = [
   },
   {
     label: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/magardev/',
+    url: '#',
   },
 ];
 

@@ -1,7 +1,7 @@
 <template>
   <section
     id="skills-section"
-    class="common-padding text-flax-smoke-200 relative z-10 overflow-y-clip bg-[#0B0B0A] shadow-2xl will-change-auto sm:mt-0"
+    class="padding-x py-[1%] text-flax-smoke-200 relative z-10 overflow-y-clip bg-[#0B0B0A] shadow-2xl will-change-auto sm:mt-0"
   >
     <div class="md:column-gap grid grid-cols-12">
       <div class="hide-on-mobile overflow-hidden md:col-span-4">
@@ -30,8 +30,8 @@
       ></h3>
     </div>
 
-    <div class="padding-y mt-6 flex w-full justify-center">
-      <div class="w-full mt-10 mx-auto">
+    <div class="py-[1%] mt-3 flex w-full justify-center">
+      <div class="w-full mt-5 mx-auto">
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-16 md:gap-x-8">
           
