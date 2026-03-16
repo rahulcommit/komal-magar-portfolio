@@ -1,32 +1,6 @@
-# Komal Magar - Full-Stack Developer Portfolio
+# Komal Magar – Full Stack Developer Portfolio
 
-### Enjoying my project? Please show your appreciation by starring it on GitHub! ⭐
-
-Welcome to my portfolio! I'm **Komal Magar**, a full-stack developer and freelancer with a passion for creating immersive web experiences. Specializing in **Vue.js**, **GSAP** animations, and **Tailwind CSS**, I craft elegant, responsive, and fully animated websites.
-
-## 📜 Important Note
-
-If you would like to use or modify this portfolio, please:
-
-1. **Star** this repository on GitHub.
-2. **Fork** the repository instead of cloning or downloading it directly.
-3. **Credit** Komal Magar as the original coder and animator, and acknowledge **Huy Nguyen** for the original UI design.
-
-In the `data.ts` file, there are resource links that credit the original designer and other relevant sources:
-
-```ts
-const resourceLinks = [
-  {
-    label: 'Huy Nguyen (the UI designer)',
-    url: 'https://www.huyng.xyz',
-  },
-  {
-    label: 'Komal Magar',
-    url: 'https://github.com/Magar/portfolio',
-  },
-```
-
-By following these guidelines, you'll be respecting the effort and collaboration behind this project.
+Welcome to my portfolio! I'm **Komal Magar**, a full-stack developer with a passion for creating immersive web experiences. Specializing in **Vue.js**, **GSAP** animations, and **Tailwind CSS**, I craft elegant, responsive, and fully animated websites.
 
 
 ## 🛠 Tech Stack
@@ -41,7 +15,7 @@ This portfolio showcases my expertise in modern web technologies, including:
 
 ## ✨ Features
 
-The entire portfolio is a dynamic and animated experience, designed to capture attention and showcase my skills. A key aspect is its visually captivating UI, originally designed by the talented freelancer **Huy Nguyen**, whom I acknowledge and credit for allowing me to use and clone his design.
+The entire portfolio is a dynamic and animated experience, designed to capture attention and showcase my skills. A key aspect is its visually captivating UI and seamless interactions.
 
 ## 🔍 Portfolio Sections
 
@@ -76,8 +50,8 @@ You can now view the portfolio on `http://localhost:5173` in your browser.
 
 ## 🌱 Future Plans
 
-I am continuously improving my portfolio and plan to add **Arabic language support** soon, making it fully bilingual for both English and Arabic users.
+I am continuously improving my portfolio and plan to add new features soon, making it more accessible and user-friendly.
 
 ## 🎨 Acknowledgments
 
-I want to extend a special thank you to **Huy Nguyen** for his original UI design, which I have cloned with his permission. His creative vision has been instrumental in shaping the look and feel of this portfolio.
+I would like to thank Huy Nguyen, the original UI designer, whose design and resources inspired this portfolio.
