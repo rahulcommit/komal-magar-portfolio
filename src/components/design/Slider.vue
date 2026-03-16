@@ -261,17 +261,17 @@
   const people = [
     {
       quote:
-        'Collaborating with Magar on multiple projects has been a true pleasure. Her exceptional skills, attention to detail, and commitment to quality consistently made her an invaluable asset to the team.',
-      author: 'Mohammad AL-Sulami',
-      position: 'Full Stack Developer',
+        'This section will be updated soon. Stay tuned.',
+      author: 'Coming Soon',
+      position: 'Stay Tuned',
       tags: ['Web Development', 'Animation', 'UI/UX'],
       profile: mohammad,
     },
     {
       quote:
-        'Working with Komal on the Axon website has been an exceptional experience. Her invaluable support and dedication were crucial in bringing this project to life. Thank you, Komal!',
-      author: 'Esmail Atta',
-      position: 'Founder of Axon',
+        'This section will be updated soon. Stay tuned.',
+      author: 'Coming Soon',
+      position: 'Stay Tuned',
       tags: ['Web Development', 'SEO'],
       profile: esmail,
     },
