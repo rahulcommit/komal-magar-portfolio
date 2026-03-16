@@ -34,7 +34,7 @@ To view the project locally, follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/magar/portfolio
+git clone https://github.com/komalmagar17/portfolio
 
 # Navigate to the project directory
 cd portfolio
