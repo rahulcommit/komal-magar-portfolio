@@ -64,17 +64,10 @@ const resourceLinks = [
 const heroText =
   'A freelance full-stack developer, making good shit since 2023, hiding bad shit since 2023.';
 
-// cal.com
-const dataCalNamespace = '30min';
-const dataCalConfig =
-  '{"layout":"month_view", "theme": "dark", "brand": "#8C8C73"}';
-
 export {
   socialLinks,
   resourceLinks,
   heroText,
   navLinks,
   navbarLinks,
-  dataCalNamespace,
-  dataCalConfig,
 };

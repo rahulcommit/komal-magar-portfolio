@@ -17,8 +17,6 @@ export default defineConfig({
     vue(),
     robots(),
     sitemap({
-      // TODO: Set production hostname before deployment
-      // hostname: 'https://YOUR-DOMAIN/',
       basePath: 'portfolio',
       changefreq: 'hourly', // default: 'daily'
       priority: 1,

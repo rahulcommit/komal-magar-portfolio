@@ -143,15 +143,6 @@
 
   const selectedWorksProps = [
     {
-      name: 'Madar',
-      category: 'Frontend',
-      tags: ['Vue.js', 'Tailwind', 'Gsap'],
-      videoSrc: work5,
-      imageBg: workBg5,
-      url: 'https://madar.services/',
-      year: '2025',
-    },
-    {
       name: 'Iphone 15 Clone',
       category: 'Frontend & Animation & 3D',
       tags: ['Animation', '3D'],
