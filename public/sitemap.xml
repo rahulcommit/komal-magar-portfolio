@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://magar.github.io/portfolio/sitemap/0.9">
-    <url>
-        <loc>https://magar.github.io/portfolio</loc>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- TODO: Add production URL entry before deployment -->
+    <!-- <url>
+        <loc>https://YOUR-DOMAIN/portfolio</loc>
         <lastmod>2024-08-30</lastmod>
         <priority>1.00</priority>
-    </url>
+    </url> -->
     <!-- <url>
         <loc>https://yourwebsite.com/about</loc>
         <lastmod>2024-08-28</lastmod>
