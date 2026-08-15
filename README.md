@@ -34,10 +34,10 @@ To view the project locally, follow these steps:
 
 ```bash
 # Clone the repository
-git clone https://github.com/komalmagar17/portfolio
+git clone https://github.com/komalmagar17/my-portfolio
 
 # Navigate to the project directory
-cd portfolio
+cd my-portfolio
 
 # Install dependencies
 npm install
